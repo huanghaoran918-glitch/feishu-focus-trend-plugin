@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="640" viewBox="0 0 1160 640">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17162f"/><stop offset="1" stop-color="#29244d"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9b8cff"/><stop offset="1" stop-color="#c8c0ff"/></linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a99cff" stop-opacity=".34"/><stop offset="1" stop-color="#a99cff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1160" height="640" fill="url(#bg)"/>
+  <text x="64" y="78" fill="#f4f1ff" font-size="34" font-weight="700" font-family="Microsoft YaHei, sans-serif">一眼看见时间投入的变化</text>
+  <text x="64" y="116" fill="#aaa4d0" font-size="18" font-family="Microsoft YaHei, sans-serif">按日汇总 · 平滑曲线 · 渐变面积 · 悬浮查看</text>
+  <rect x="52" y="150" width="1056" height="430" rx="22" fill="#1d1b3a" stroke="#46416e" stroke-width="2"/>
+  <text x="88" y="205" fill="#e8e4ff" font-size="20" font-family="Microsoft YaHei, sans-serif">每日花费时长趋势</text>
+  <text x="88" y="236" fill="#8f89b4" font-size="14" font-family="Microsoft YaHei, sans-serif">单位：小时 · 示意数据</text>
+  <g stroke="#565174" stroke-opacity=".55" stroke-dasharray="5 8"><path d="M120 300H1040M120 365H1040M120 430H1040M120 495H1040"/></g>
+  <g fill="#8e88b0" font-size="13" font-family="Arial, sans-serif"><text x="80" y="304">6</text><text x="80" y="369">4</text><text x="80" y="434">2</text><text x="80" y="499">0</text></g>
+  <path d="M120 456 C170 435 195 383 250 395 S335 470 390 386 S470 318 525 346 S610 420 665 330 S760 296 815 319 S900 265 955 286 S1010 248 1040 240 L1040 495 L120 495Z" fill="url(#area)"/>
+  <path d="M120 456 C170 435 195 383 250 395 S335 470 390 386 S470 318 525 346 S610 420 665 330 S760 296 815 319 S900 265 955 286 S1010 248 1040 240" fill="none" stroke="url(#line)" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#ded9ff"><circle cx="390" cy="386" r="6"/><circle cx="665" cy="330" r="6"/><circle cx="955" cy="286" r="6"/></g>
+  <g fill="#8f89b4" font-size="13" font-family="Arial, sans-serif"><text x="120" y="528">11/01</text><text x="345" y="528">11/08</text><text x="575" y="528">11/15</text><text x="805" y="528">11/22</text><text x="1000" y="528">11/29</text></g>
+  <g font-family="Microsoft YaHei, sans-serif" font-size="15"><rect x="88" y="548" width="88" height="26" rx="8" fill="#3c3765"/><text x="110" y="566" fill="#d9d3ff">近7天</text><rect x="186" y="548" width="88" height="26" rx="8" fill="#292647"/><text x="208" y="566" fill="#aaa4d0">近15天</text><rect x="284" y="548" width="88" height="26" rx="8" fill="#292647"/><text x="306" y="566" fill="#aaa4d0">近30天</text><rect x="382" y="548" width="88" height="26" rx="8" fill="#292647"/><text x="404" y="566" fill="#aaa4d0">近一年</text><rect x="480" y="548" width="70" height="26" rx="8" fill="#292647"/><text x="501" y="566" fill="#aaa4d0">全部</text><text x="800" y="566" fill="#aaa4d0">开始日期　2026-11-01　至　结束日期　2026-11-30</text></g>
+</svg>
