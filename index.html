@@ -1,0 +1,5 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>每日花费时长趋势</title></head>
+<body><main id="app"><header><div class="heading">每日花费时长趋势</div><div id="status">正在连接飞书…</div></header><section id="settings" hidden><label>数据源<select id="table"></select></label><label>日期<select id="date"></select></label><label>时长<select id="duration"></select></label><button id="bind">保存配置</button></section><div id="chart"></div><footer><div class="quick"><button data-days="7">近7天</button><button data-days="15">近15天</button><button data-days="30">近30天</button><button data-days="365">近一年</button><button data-days="all">全部</button></div><div class="dates"><input id="from" type="date" aria-label="开始日期"><span>至</span><input id="to" type="date" aria-label="结束日期"></div></footer><div id="error" role="alert" hidden></div></main><script type="module" src="/src/main.js"></script></body>
+</html>
