@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="640" viewBox="0 0 1160 640">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17162f"/><stop offset="1" stop-color="#29244d"/></linearGradient><linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9b8cff"/><stop offset="1" stop-color="#c8c0ff"/></linearGradient></defs>
+  <rect width="1160" height="640" fill="url(#bg)"/>
+  <text x="64" y="82" fill="#f4f1ff" font-size="34" font-weight="700" font-family="Microsoft YaHei, sans-serif">时间范围，按你的复盘节奏选择</text>
+  <text x="64" y="120" fill="#aaa4d0" font-size="18" font-family="Microsoft YaHei, sans-serif">快捷范围与自定义日期并存，不需要改动原始记录</text>
+  <rect x="64" y="164" width="1032" height="390" rx="22" fill="#1d1b3a" stroke="#46416e" stroke-width="2"/>
+  <text x="100" y="220" fill="#e8e4ff" font-size="20" font-family="Microsoft YaHei, sans-serif">选择统计范围</text>
+  <g font-family="Microsoft YaHei, sans-serif" font-size="18"><rect x="100" y="254" width="144" height="48" rx="10" fill="#4b447b"/><text x="140" y="284" fill="#f1eeff">近7天</text><rect x="260" y="254" width="144" height="48" rx="10" fill="#292647"/><text x="300" y="284" fill="#b5afd4">近15天</text><rect x="420" y="254" width="144" height="48" rx="10" fill="#292647"/><text x="460" y="284" fill="#b5afd4">近30天</text><rect x="580" y="254" width="144" height="48" rx="10" fill="#292647"/><text x="620" y="284" fill="#b5afd4">近一年</text><rect x="740" y="254" width="112" height="48" rx="10" fill="#292647"/><text x="778" y="284" fill="#b5afd4">全部</text></g>
+  <text x="100" y="360" fill="#e8e4ff" font-size="18" font-family="Microsoft YaHei, sans-serif">自定义日期范围</text>
+  <rect x="100" y="386" width="330" height="66" rx="10" fill="#292647" stroke="#5d5685"/><text x="124" y="426" fill="#c7c1e5" font-size="17" font-family="Arial, sans-serif">2026-11-01</text>
+  <text x="450" y="426" fill="#8f89b4" font-size="18" font-family="Microsoft YaHei, sans-serif">至</text>
+  <rect x="480" y="386" width="330" height="66" rx="10" fill="#292647" stroke="#5d5685"/><text x="504" y="426" fill="#c7c1e5" font-size="17" font-family="Arial, sans-serif">2026-11-30</text>
+  <rect x="844" y="386" width="200" height="66" rx="10" fill="#4b447b"/><text x="890" y="426" fill="#f1eeff" font-size="18" font-family="Microsoft YaHei, sans-serif">应用范围</text>
+  <text x="100" y="504" fill="#8f89b4" font-size="15" font-family="Microsoft YaHei, sans-serif">示意界面 · 实际可选日期取决于当前数据表中的有效记录范围</text>
+</svg>
