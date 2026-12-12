@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="436" viewBox="0 0 700 436">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17162f"/><stop offset="1" stop-color="#28244b"/></linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9b8cff"/><stop offset="1" stop-color="#c8c0ff"/></linearGradient>
+    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a99cff" stop-opacity=".34"/><stop offset="1" stop-color="#a99cff" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="700" height="436" fill="url(#bg)"/>
+  <circle cx="620" cy="30" r="150" fill="#7668c9" opacity=".08"/>
+  <text x="42" y="62" fill="#f4f1ff" font-size="28" font-weight="700" font-family="Microsoft YaHei, sans-serif">每日花费时长趋势</text>
+  <text x="42" y="91" fill="#aaa4d0" font-size="14" font-family="Microsoft YaHei, sans-serif">让每天的时间投入，变成清晰、连续的趋势</text>
+  <rect x="32" y="116" width="636" height="282" rx="18" fill="#1d1b3a" stroke="#46416e"/>
+  <text x="56" y="151" fill="#e8e4ff" font-size="14" font-family="Microsoft YaHei, sans-serif">专注时长</text>
+  <text x="56" y="172" fill="#8f89b4" font-size="11" font-family="Microsoft YaHei, sans-serif">单位：小时 · 示意数据</text>
+  <g stroke="#565174" stroke-opacity=".55" stroke-dasharray="4 6"><path d="M78 214H635M78 257H635M78 300H635M78 343H635"/></g>
+  <g fill="#8e88b0" font-size="10" font-family="Arial, sans-serif"><text x="48" y="217">6</text><text x="48" y="260">4</text><text x="48" y="303">2</text><text x="48" y="346">0</text></g>
+  <path d="M80 310 C112 295 126 270 159 278 S209 321 242 269 S294 227 328 244 S379 280 412 226 S470 207 505 222 S557 188 594 198 S620 181 635 174 L635 343 L80 343Z" fill="url(#area)"/>
+  <path d="M80 310 C112 295 126 270 159 278 S209 321 242 269 S294 227 328 244 S379 280 412 226 S470 207 505 222 S557 188 594 198 S620 181 635 174" fill="none" stroke="url(#line)" stroke-width="4" stroke-linecap="round"/>
+  <g fill="#dcd6ff"><circle cx="242" cy="269" r="4"/><circle cx="412" cy="226" r="4"/><circle cx="594" cy="198" r="4"/></g>
+  <g fill="#8f89b4" font-size="10" font-family="Arial, sans-serif"><text x="80" y="365">11/01</text><text x="215" y="365">11/08</text><text x="350" y="365">11/15</text><text x="485" y="365">11/22</text><text x="600" y="365">11/29</text></g>
+  <g font-family="Microsoft YaHei, sans-serif" font-size="11"><rect x="54" y="376" width="58" height="1" fill="#514b78"/><text x="512" y="390" fill="#aaa4d0">近7天　近15天　近30天　近一年　全部</text></g>
+</svg>
